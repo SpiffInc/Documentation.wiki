@@ -7,7 +7,7 @@ Spiff has four methods for importing your commission data into our app. Here are
 
 ## Direct Connection
 
-Currently we only support direct connections to Salesforce, Quickbooks Online, and Looker.
+Currently we only support direct connections to Salesforce, Quickbooks Online, Stripe, and Looker.
 
 Connecting with any of the aforementioned CRMs is simple. All you have to do is log into your Spiff account as an admin and select the [connector you'd like to use from the Connectors page](https://app.spiff.com/connectors). This automatically imports data and each connector has specific configuration options.
 
