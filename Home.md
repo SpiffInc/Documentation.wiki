@@ -2,7 +2,7 @@ Welcome to the Documentation wiki! This is Spiff's public-facing documentation s
 
 Some of the links may reference [Stack Overflow](https://stackoverflow.com/) articles, note that you may need an account to view those.
 
-### Where To Find What
+## Where To Find What Documentation
 
 #### Internal
 - Technical questions related to code, engineering, or onboarding can be asked, answered, and searched in [Spiff's StackOverflow Instance](https://stackoverflow.com/c/spiff-com/questions)
