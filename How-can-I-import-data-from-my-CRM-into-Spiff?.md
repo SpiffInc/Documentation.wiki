@@ -13,14 +13,14 @@ Connecting with any of the aforementioned CRMs is simple. All you have to do is 
 
 ## Manual Import Wizard
 
-Within Spiff we've built a method to take any set of data, slice it into different tabs and import it from within Spiff. The manual import wizard takes a spreadsheet in `xlxs` format with some specific requirements. You can read more about those [here](https://stackoverflow.com/c/spiff-com/questions/637)
+Within Spiff we've built a method to take any set of data, slice it into different tabs and import it from within Spiff. The manual import wizard takes a spreadsheet in `xlxs` format with some specific requirements. Ask us for more details about those requirements if needed.
 
 ## Manual Import API Endpoint
 
 If you're using the Excel spreadsheet from the previous option, you can actually automate the process by sending a POST request to `https://app.spiff.com/api/v1/manual_imports` with the spreadsheet as a multipart file called `attachment`
 
-See [this item](https://stackoverflow.com/c/spiff-com/a/703/3) for details on how to authenticate your API request.
+Ask us for details on how to authenticate your API request.
 
 ## Webhook API
 
-Optionally you can also send data record-by-record to Spiff's webhook API. To get started with this, you let us know which types of records you want to start syncing and we'll give you a specific URL for each. From there you send a PUT request to the URL to insert a record and a DELETE request to remove it. Each request will need to be authenticated. See [this item](https://stackoverflow.com/c/spiff-com/a/703/3) for details on how to authenticate your API request.
+Optionally you can also send data record-by-record to Spiff's webhook API. To get started with this, you let us know which types of records you want to start syncing and we'll give you a specific URL for each. From there you send a PUT request to the URL to insert a record and a DELETE request to remove it. Each request will need to be authenticated. Ask us for details on how to authenticate your API request.
