@@ -16,4 +16,4 @@ We have a few canned reports that can be retrieved through your Spiff instance. 
 
 ## Advanced Reporting Data
 
-As of right now, advanced reporting is only available if you have a business intelligence tool such as Tableau, Domo, etc. Contact your account manager for more details about this product.
+Insights into your data can be made available by enabling a feature on your account. Talk to your representative to add the feature.
